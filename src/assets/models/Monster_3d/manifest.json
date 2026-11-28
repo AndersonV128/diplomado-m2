@@ -1,0 +1,122 @@
+{
+  "version": 1,
+  "modelId": "Monster_3d",
+  "name": "Monster_3d",
+  "sourceFormat": "usd",
+  "bounds": {
+    "min": [
+      -1.0637614727020264,
+      -1.3475821018218994,
+      -1.980298399925232
+    ],
+    "max": [
+      1.0632367134094238,
+      1.5290998220443726,
+      1.7818642854690552
+    ],
+    "center": [
+      -0.00026237964630126953,
+      0.09075886011123657,
+      -0.09921705722808838
+    ],
+    "radius": 2.595827818162903
+  },
+  "analysis": {
+    "vertices": 577331,
+    "triangles": 1152895,
+    "materials": 2,
+    "submeshes": 2,
+    "fileBytes": 16455844,
+    "hasUvs": true,
+    "hasNormals": true,
+    "hasTangents": false,
+    "hasVertexColors": true,
+    "hasVariedVertexColors": true,
+    "textureCount": 0,
+    "textureMaxResolution": 0,
+    "textureTotalBytes": 0,
+    "dimensions": [
+      2.12699818611145,
+      2.876681923866272,
+      3.762162685394287
+    ],
+    "boundingBox": {
+      "min": [
+        -1.0637614727020264,
+        -1.3475821018218994,
+        -1.980298399925232
+      ],
+      "max": [
+        1.0632367134094238,
+        1.5290998220443726,
+        1.7818642854690552
+      ]
+    },
+    "hasRigging": false,
+    "hasAnimations": false,
+    "hasMorphTargets": false,
+    "estimatedRamBytes": 53122824,
+    "estimatedGpuBytes": 36666980,
+    "issues": [
+      {
+        "code": "high-poly",
+        "severity": "warn",
+        "message": "Alta densidad (1.152.895 triángulos). Se recomienda generar LODs adaptativos."
+      }
+    ],
+    "needsOptimization": true,
+    "recommendedProfile": "balanced"
+  },
+  "profile": "auto",
+  "lods": [
+    {
+      "level": 0,
+      "path": "lod0.glb",
+      "triangles": 217998,
+      "vertices": 109436,
+      "bytes": 6892488,
+      "geometricError": 0.00072,
+      "screenSizeThreshold": 0.56
+    },
+    {
+      "level": 1,
+      "path": "lod1.glb",
+      "triangles": 57499,
+      "vertices": 29016,
+      "bytes": 1823116,
+      "geometricError": 0.00318,
+      "screenSizeThreshold": 0.32
+    },
+    {
+      "level": 2,
+      "path": "lod2.glb",
+      "triangles": 15164,
+      "vertices": 7741,
+      "bytes": 484468,
+      "geometricError": 0.01317,
+      "screenSizeThreshold": 0.16
+    },
+    {
+      "level": 3,
+      "path": "lod3.glb",
+      "triangles": 4000,
+      "vertices": 2100,
+      "bytes": 130760,
+      "geometricError": 0.10642,
+      "screenSizeThreshold": 0
+    }
+  ],
+  "textures": [],
+  "recommendedInitialLod": 3,
+  "streaming": {
+    "progressive": true,
+    "memoryBudgetMb": 96,
+    "meshCompression": "none",
+    "textureCompression": "webp"
+  },
+  "bakedMaps": {
+    "normal": false,
+    "ao": false,
+    "baseColorFromVertex": false
+  }
+}
